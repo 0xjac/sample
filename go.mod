@@ -1,3 +1,3 @@
-module github.com/0xjac/sample.git/
+module codeberg.org/0xjac/sample.git
 
 go 1.24
